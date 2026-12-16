@@ -3,7 +3,7 @@
 
 package:
   name: r-htm2txt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a077c4c5c055033441a8f1425a0ec2cd497b85930f3bf99715ed738227db0338
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
